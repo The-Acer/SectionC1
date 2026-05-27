@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Question1.2/Question1.2.csproj" />
+  <Project Path="Question1/Question1.csproj" />
+  <Project Path="SectionC1/SectionC1.csproj" />
+</Solution>
